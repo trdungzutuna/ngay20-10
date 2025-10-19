@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Chúc mừng Ngày Phụ nữ Việt Nam 💖</title>
+
+<meta property="og:title" content="💖 Lời chúc 20/10 dành riêng cho bạn" />
+<meta property="og:description" content="Chúc bạn luôn rạng rỡ, hạnh phúc và được yêu thương mỗi ngày!" />
+<meta property="og:image" content="https://tungduy1704.github.io/Vietnam-Women-s-Day/og-image.jpg" />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://tungduy1704.github.io/Vietnam-Women-s-Day/wish.html" />
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  min-height:100vh;
+  background: linear-gradient(135deg,#ff6b9d 0%, #c06c84 50%, #6c5b7b 100%);
+  color:#fff; overflow-x:hidden; position:relative;
+  display:flex; align-items:center; justify-content:center; padding:28px;
+}
+.card{
+  width:min(720px,100%); background:rgba(255,255,255,.95); color:#422a3a;
+  border-radius:28px; padding:40px 28px; box-shadow:0 24px 70px rgba(0,0,0,.35);
+  backdrop-filter: blur(10px); position:relative; z-index:2;
+  animation: rise .7s ease-out both;
+}
+@keyframes rise{from{opacity:0; transform:translateY(18px)} to{opacity:1; transform:none}}
+h1{font-size:2.2rem; text-align:center; color:#c2185b; margin-bottom:10px}
+.badge{display:block; text-align:center; margin:0 auto 22px; padding:10px 22px;
+  border-radius:999px; background:#ffe5f0; color:#c2185b; font-weight:700; width:max-content}
+p.lead{font-size:1.15rem; text-align:center; color:#5a3b4b; margin-bottom:18px; font-style:italic}
+ul{list-style:none; display:grid; gap:12px; margin:14px 0}
+li{
+  background:linear-gradient(135deg,#ffeef8 0%, #ffe5f0 100%);
+  padding:14px 16px; border-radius:14px; display:flex; gap:12px; align-items:flex-start;
+  box-shadow:0 6px 20px rgba(233,30,99,.18)
+}
+.closing{
+  margin-top:18px; text-align:center; font-weight:700;
+  background:linear-gradient(135deg,#e91e63 0%, #c2185b 100%);
+  color:#fff; padding:14px; border-radius:16px; box-shadow:0 12px 26px rgba(233,30,99,.35)
+}
+.flowers{font-size:2rem; text-align:center; margin-top:18px}
+.flower{position:fixed; top:-50px; font-size:28px; animation:fall linear infinite; opacity:.9; z-index:1}
+@keyframes fall{to{transform:translateY(100vh) rotate(360deg)}}
+@media (max-width:520px){ h1{font-size:1.7rem} .card{padding:28px 18px} }
+
+/* Nút phát nhạc nổi */
+.play-btn{
+  position:fixed; right:16px; bottom:16px;
+  padding:12px 18px; border:0; border-radius:999px;
+  background:#c2185b; color:#fff; font-weight:700; cursor:pointer;
+  box-shadow:0 8px 24px rgba(194,24,91,.4); z-index:3;
+  transition:transform .15s;
+}
+.play-btn:active{ transform:scale(.95) }
+
+/* Thanh gợi ý mở ngoài trình duyệt (khi ở in-app webview) */
+.open-external {
+  position:fixed; left:50%; transform:translateX(-50%);
+  top:10px; z-index:5; background:rgba(255,255,255,.95); color:#4a2c3c;
+  border-radius:999px; padding:8px 14px; font-size:.9rem; box-shadow:0 6px 20px rgba(0,0,0,.2);
+  display:none;
+}
+.open-external a{ color:#c2185b; font-weight:700; text-decoration:none }
+</style>
+</head>
+<body>
+<!-- Nhạc nền -->
+<audio id="bgm" preload="auto" playsinline loop
+  src="https://tungduy1704.github.io/Vietnam-Women-s-Day/Harmony-of-the-Earth-chosic.com_.mp3"></audio>
+
+<!-- Nút nhỏ ở góc để phát/đổi trạng thái -->
+<button id="play" class="play-btn" aria-label="Phát nhạc nền">🔈 Phát nhạc</button>
+
+<!-- Gợi ý mở ngoài trình duyệt -->
+<div id="ext" class="open-external">
+  Nếu không nghe nhạc, hãy <a id="openExternal" href="#" rel="noopener">mở bằng trình duyệt ngoài</a>.
+</div>
+
+<!-- hiệu ứng hoa rơi -->
+<script>
+const emojis=['🌹','🌸','🌺','🌷','🌻','💐','🌼','💮'];
+function drop(){const f=document.createElement('div'); f.className='flower';
+f.textContent=emojis[Math.random()*emojis.length|0];
+f.style.left=Math.random()*100+'%'; f.style.animationDuration=(5+Math.random()*3)+'s';
+f.style.animationDelay=(Math.random()*1.5)+'s'; document.body.appendChild(f);
+setTimeout(()=>f.remove(),8000);}
+setInterval(drop,300); for(let i=0;i<10;i++) setTimeout(drop,i*180);
+</script>
+
+<!-- Nội dung thiệp -->
+<main class="card" role="main" aria-label="Lời chúc 20/10">
+  <h1>💖 Chúc Mừng Ngày Phụ nữ Việt Nam 💖</h1>
+  <span class="badge">20 • 10 • 2025</span>
+  <p class="lead">Chào mấy cưng tổ 1 Y24B — chúc bạn luôn rạng rỡ, hạnh phúc và được yêu thương mỗi ngày!</p>
+  <ul>
+    <li>🌸 <div><b>Vẻ đẹp rạng rỡ:</b> Mãi tươi trẻ, rạng ngời với nụ cười luôn nở trên môi.</div></li>
+    <li>💪 <div><b>Sức mạnh nội tâm:</b> Vững vàng, tự tin và là nguồn cảm hứng cho mọi người.</div></li>
+    <li>✨ <div><b>Thành công bền vững:</b> Gặt hái thành tựu xứng đáng với nỗ lực không ngừng.</div></li>
+    <li>❤️ <div><b>Hạnh phúc viên mãn:</b> Gia đình ấm áp, tình yêu bền vững, luôn được trân trọng.</div></li>
+    <li>🌟 <div><b>Lan tỏa tích cực:</b> Mang yêu thương và niềm vui đến mọi nơi bạn đến.</div></li>
+  </ul>
+  <div class="closing">💝 Chúc mấy cưng một ngày 20/10 thật ý nghĩa và trọn vẹn! 💝</div>
+  <div class="flowers">🌹 🌸 🌺 🌷 🌻</div>
+</main>
+
+<!-- Phát nhạc: autoplay-muted + unmute khi có tương tác -->
+<script>
+const bgm = document.getElementById('bgm');
+const playBtn = document.getElementById('play');
+const extBar = document.getElementById('ext');
+const openExt = document.getElementById('openExternal');
+
+const TARGET_VOL = 0.4;
+function isInApp(){return /zalo|fbav|line|instagram|tiktok|micromessenger/i.test(navigator.userAgent);}
+function openInBrowser(e){e.preventDefault(); window.open(location.href, '_blank');}
+function setPlayingUI(p){ playBtn.textContent = p ? "🔊 Đang phát" : "🔈 Phát nhạc"; }
+
+function fadeTo(vol, ms=800){
+  const steps=24, start=bgm.volume, step=(vol-start)/steps;
+  let i=0; const iv=setInterval(()=>{
+    i++; bgm.volume = Math.max(0, Math.min(1, start + step*i));
+    if(i>=steps){ bgm.volume = vol; clearInterval(iv); }
+  }, ms/steps);
+}
+
+async function autoplayMuted(){
+  try{
+    bgm.muted = true;     // cho phép autoplay
+    bgm.volume = 0.0;
+    await bgm.play();     // phát không tiếng
+    setPlayingUI(true);
+  }catch(e){
+    setPlayingUI(false);  // nếu vẫn bị chặn, chờ tương tác
+  }
+}
+
+async function unmuteAndFade(){
+  try{
+    if(bgm.paused) await bgm.play();
+    if(bgm.muted || bgm.volume === 0){
+      bgm.muted = false;
+      fadeTo(TARGET_VOL, 900);
+      setPlayingUI(true);
+    }
+  }catch(e){
+    // bỏ qua
+  }
+}
+
+function attachFirstInteraction(){
+  const once = async () => { await unmuteAndFade(); cleanup(); };
+  const cleanup = () => ['pointerdown','touchstart','click','keydown','scroll']
+    .forEach(evt=>document.removeEventListener(evt, once));
+  ['pointerdown','touchstart','click','keydown','scroll']
+    .forEach(evt=>document.addEventListener(evt, once, { once:true, passive:true }));
+}
+
+document.addEventListener('DOMContentLoaded', async () => {
+  if(isInApp()){
+    extBar.style.display='block';
+    openExt.addEventListener('click', openInBrowser);
+  }
+  await autoplayMuted();       // tự phát KHÔNG tiếng
+  attachFirstInteraction();    // mở tiếng khi có bất kỳ tương tác nào
+});
+
+// Nút góc phải: phát/mở tiếng thủ công
+playBtn.addEventListener('click', unmuteAndFade);
+</script>
+</body>
+</html>
+
